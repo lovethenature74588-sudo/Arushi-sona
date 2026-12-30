@@ -1,0 +1,6 @@
+{
+  "name": "Arushi Voice Assistant",
+  "description": "Multilingual real-time voice-to-voice AI assistant with seamless language switching and platform-aware app control and calling bridge.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
